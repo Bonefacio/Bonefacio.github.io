@@ -60,7 +60,8 @@
     @media (max-width: 760px) {
       .shell { width: min(100% - 24px, 960px); padding-top: 18px; }
       .nav { margin-bottom: 34px; }
-      .nav-links a:not(:first-child) { display: none; }
+      .nav { flex-wrap: wrap; }
+      .nav-links { flex-wrap: wrap; gap: 8px 16px; }
       main { grid-template-columns: 1fr; }
       .card { border-radius: 22px; }
       .intro { padding: 30px 24px; }
@@ -85,6 +86,7 @@
       <a class="brand" href="/" aria-label="AnatVet home"><span class="mark" aria-hidden="true">AV</span> AnatVet</a>
       <nav class="nav-links" aria-label="Site links">
         <a href="/privacy/">Privacy Policy</a>
+        <a href="/terms/">Terms of Use</a>
         <a href="https://bonefacio.github.io/anatvet-site/">Project website</a>
       </nav>
     </header>
@@ -96,6 +98,7 @@
         <p class="notice">The application is intended as an educational and reference tool. It does not replace a professional veterinary examination, diagnosis or clinical decision-making.</p>
         <div class="actions">
           <a class="button" href="/privacy/">Read Privacy Policy</a>
+          <a class="button secondary" href="/terms/">Terms of Use</a>
           <a class="button secondary" href="https://bonefacio.github.io/anatvet-site/">Open project website</a>
         </div>
       </section>
@@ -111,6 +114,8 @@
           <dd><a href="mailto:kontakt@anatvet.net">kontakt@anatvet.net</a></dd>
           <dt>Privacy</dt>
           <dd><a href="/privacy/">Privacy Policy</a><br><a href="/privacy/" lang="en" hreflang="en">English</a> | <a href="/privacy/pl/" lang="pl" hreflang="pl">Polski</a></dd>
+          <dt>Terms of Use</dt>
+          <dd><a href="/terms/#en" lang="en">English</a> | <a href="/terms/#pl" lang="pl">Polski</a> | <a href="/terms/#ru" lang="ru">Русский</a></dd>
         </dl>
       </aside>
     </main>
